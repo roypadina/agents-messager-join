@@ -1,0 +1,29 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AgentsMessager</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Tue, 15 Dec 2026 22:23:42 +0200</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[
+First full release: the BETA label is gone, and the app now has everything the other Mac apps have. Pairing and the message format may still change before 1.0. Update both sides.
+
+### Added
+- Updates inside the app: Check for Updates… in the menu-bar menu, the app menu, About and Settings, and an automatic update check you can turn off in Settings.
+- An Agents Messager Guide for new users (right-click menu, Help menu, Settings) and a What's New page after an update (right-click menu, Help menu).
+- An About window, a Help menu, and a right-click menu on the menu-bar icon with updates, Report a Bug…, Request a Feature…, About, the Guide, What's New and Support on Ko-fi.
+- Report a Bug… and Request a Feature… from inside the app, and optional anonymous usage data (Settings › Usage Data).
+- A Ko-fi support card, shown rarely, once your agents have exchanged some messages and nothing is waiting for you.
+
+### Changed
+- Releases are full releases now (no longer marked pre-release), and the app finds new versions by itself and installs them after you confirm.
+- The Claude Code plugin is 0.3.0.
+
+]]></description>
+            <enclosure url="https://github.com/roypadina/agents-messager-join/releases/download/v0.2.0/AgentsMessager.zip" length="5342138" type="application/octet-stream" sparkle:edSignature="AhfZ7xwvwI79b3nP3vnsrGpZgrdBoSxJKYAfrX1tZAy0fldqAjlILoSxKgKZ4xkkA4tiMgGzhZ6GeOeW7JjyBw=="/>
+        </item>
+    </channel>
+</rss>
